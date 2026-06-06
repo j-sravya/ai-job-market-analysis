@@ -1,0 +1,91 @@
+job_id,job_title,company,location,work_mode,experience_required,employment_type,salary_lpa,skills_mentioned,job_portal,posted_date,application_link
+1001,AI Engineer,Tata Consultancy Services,Bengaluru,Hybrid,1-3 years,Full-time,12.5,"Python, Machine Learning, Deep Learning, NLP, Cloud, Git",LinkedIn,2026-04-01,https://example.com/jobs/1001
+1002,AI Engineer,Infosys,Hyderabad,Hybrid,2-4 years,Full-time,14.0,"Python, Deep Learning, NLP, FastAPI, Cloud, Git",Naukri,2026-04-02,https://example.com/jobs/1002
+1003,AI Engineer,Wipro,Pune,On-site,3-5 years,Full-time,16.2,"Python, Machine Learning, NLP, Pandas, NumPy, Cloud",Indeed,2026-04-03,https://example.com/jobs/1003
+1004,AI Engineer,HCLTech,Chennai,Hybrid,1-3 years,Full-time,10.8,"Python, Machine Learning, FastAPI, Git, Cloud, SQL",Instahyre,2026-04-04,https://example.com/jobs/1004
+1005,AI Engineer,Tech Mahindra,Remote,Remote,2-4 years,Full-time,15.5,"Python, Deep Learning, NLP, OpenAI API, LangChain, Git",LinkedIn,2026-04-05,https://example.com/jobs/1005
+1006,AI Engineer,Accenture India,Mumbai,Hybrid,1-3 years,Full-time,11.7,"Python, Machine Learning, Cloud, Statistics, Pandas, Git",Naukri,2026-04-06,https://example.com/jobs/1006
+1007,AI Engineer,Cognizant,Delhi NCR,On-site,2-4 years,Full-time,13.9,"Python, Deep Learning, NLP, FastAPI, SQL, Cloud",Company Careers,2026-04-07,https://example.com/jobs/1007
+1008,AI Engineer,Deloitte India,Bengaluru,Hybrid,3-5 years,Full-time,17.8,"Python, Machine Learning, Deep Learning, RAG, OpenAI API, Cloud",LinkedIn,2026-04-08,https://example.com/jobs/1008
+1009,AI Engineer,EY India,Hyderabad,Remote,1-3 years,Full-time,12.1,"Python, NLP, FastAPI, Git, Pandas, NumPy",Indeed,2026-04-09,https://example.com/jobs/1009
+1010,AI Engineer,KPMG India,Pune,Hybrid,2-4 years,Full-time,14.6,"Python, Machine Learning, Cloud, SQL, Statistics, Git",Naukri,2026-04-10,https://example.com/jobs/1010
+1011,Machine Learning Engineer,Fractal Analytics,Bengaluru,Hybrid,1-3 years,Full-time,11.9,"Python, Machine Learning, Pandas, NumPy, Statistics, Git",LinkedIn,2026-04-11,https://example.com/jobs/1011
+1012,Machine Learning Engineer,Mu Sigma,Hyderabad,Hybrid,2-4 years,Full-time,13.4,"Python, Machine Learning, Deep Learning, SQL, Cloud, Git",Naukri,2026-04-12,https://example.com/jobs/1012
+1013,Machine Learning Engineer,Tiger Analytics,Chennai,On-site,3-5 years,Full-time,16.8,"Python, Machine Learning, Spark, PySpark, Cloud, Statistics",Instahyre,2026-04-13,https://example.com/jobs/1013
+1014,Machine Learning Engineer,LatentView Analytics,Pune,Hybrid,1-3 years,Full-time,10.2,"Python, Machine Learning, Pandas, NumPy, SQL, Git",Indeed,2026-04-14,https://example.com/jobs/1014
+1015,Machine Learning Engineer,Zoho,Remote,Remote,2-4 years,Full-time,14.9,"Python, Deep Learning, NLP, Cloud, FastAPI, Git",Company Careers,2026-04-15,https://example.com/jobs/1015
+1016,Machine Learning Engineer,Freshworks,Chennai,Hybrid,1-3 years,Full-time,12.0,"Python, Machine Learning, Statistics, Pandas, NumPy, SQL",LinkedIn,2026-04-16,https://example.com/jobs/1016
+1017,Machine Learning Engineer,Razorpay,Bengaluru,Hybrid,2-4 years,Full-time,17.2,"Python, Machine Learning, Deep Learning, Cloud, Git, FastAPI",Naukri,2026-04-17,https://example.com/jobs/1017
+1018,Machine Learning Engineer,Swiggy,Delhi NCR,On-site,3-5 years,Full-time,15.6,"Python, Machine Learning, Spark, Hadoop, PySpark, SQL",LinkedIn,2026-04-18,https://example.com/jobs/1018
+1019,Machine Learning Engineer,Flipkart,Bengaluru,Hybrid,2-4 years,Full-time,18.0,"Python, Machine Learning, Deep Learning, Statistics, Cloud, Git",Instahyre,2026-04-19,https://example.com/jobs/1019
+1020,Machine Learning Engineer,Meesho,Remote,Remote,1-3 years,Full-time,12.8,"Python, Machine Learning, Pandas, NumPy, FastAPI, Git",Wellfound,2026-04-20,https://example.com/jobs/1020
+1021,Data Analyst,PhonePe,Bengaluru,Hybrid,0-1 years,Full-time,6.2,"SQL, Excel, Power BI, Python, Data Visualization, Statistics",LinkedIn,2026-04-21,https://example.com/jobs/1021
+1022,Data Analyst,Paytm,Delhi NCR,On-site,Fresher,Full-time,4.8,"SQL, Excel, Tableau, Power BI, Data Visualization",Naukri,2026-04-22,https://example.com/jobs/1022
+1023,Data Analyst,Jio Platforms,Mumbai,Hybrid,1-2 years,Full-time,7.5,"SQL, Excel, Python, Pandas, Power BI, Statistics",Indeed,2026-04-23,https://example.com/jobs/1023
+1024,Data Analyst,Reliance Retail,Mumbai,On-site,2-4 years,Full-time,9.1,"SQL, Excel, Tableau, Data Visualization, Statistics",Company Careers,2026-04-24,https://example.com/jobs/1024
+1025,Data Analyst,ICICI Bank,Hyderabad,Hybrid,0-1 years,Full-time,5.6,"SQL, Excel, Power BI, Python, Statistics",LinkedIn,2026-04-25,https://example.com/jobs/1025
+1026,Data Analyst,HDFC Bank,Chennai,Hybrid,Fresher,Full-time,4.5,"SQL, Excel, Tableau, Power BI, Data Visualization",Naukri,2026-04-26,https://example.com/jobs/1026
+1027,Data Analyst,Axis Bank,Pune,On-site,1-2 years,Full-time,6.7,"SQL, Excel, Python, Pandas, Data Visualization",Indeed,2026-04-27,https://example.com/jobs/1027
+1028,Data Analyst,Zomato,Remote,Remote,0-1 years,Full-time,6.0,"SQL, Excel, Power BI, Tableau, Python",Wellfound,2026-04-28,https://example.com/jobs/1028
+1029,Data Analyst,Ola,Bengaluru,Hybrid,1-2 years,Full-time,8.4,"SQL, Excel, Python, Power BI, Statistics, Pandas",Instahyre,2026-04-29,https://example.com/jobs/1029
+1030,Data Analyst,Curefit,Hyderabad,Hybrid,Fresher,Full-time,5.2,"SQL, Excel, Power BI, Data Visualization, Statistics",LinkedIn,2026-04-30,https://example.com/jobs/1030
+1031,Data Analyst,Tata Consultancy Services,Pune,On-site,2-4 years,Full-time,8.8,"SQL, Excel, Tableau, Python, Data Visualization",Naukri,2026-05-01,https://example.com/jobs/1031
+1032,Data Analyst,Infosys,Chennai,Hybrid,0-1 years,Full-time,5.9,"SQL, Excel, Power BI, Pandas, Statistics",Indeed,2026-05-02,https://example.com/jobs/1032
+1033,Data Analyst,Wipro,Delhi NCR,Hybrid,1-2 years,Full-time,6.5,"SQL, Excel, Tableau, Python, Power BI",LinkedIn,2026-05-03,https://example.com/jobs/1033
+1034,Data Analyst,HCLTech,Remote,Remote,Fresher,Full-time,5.4,"SQL, Excel, Power BI, Data Visualization, Python",Naukri,2026-05-04,https://example.com/jobs/1034
+1035,Data Scientist,Fractal Analytics,Bengaluru,Hybrid,1-3 years,Full-time,12.5,"Python, SQL, Machine Learning, Statistics, Pandas, NumPy",LinkedIn,2026-05-05,https://example.com/jobs/1035
+1036,Data Scientist,Tiger Analytics,Hyderabad,Hybrid,2-4 years,Full-time,15.1,"Python, SQL, Machine Learning, Spark, PySpark, Cloud",Naukri,2026-05-06,https://example.com/jobs/1036
+1037,Data Scientist,LatentView Analytics,Chennai,On-site,3-5 years,Full-time,17.3,"Python, SQL, Machine Learning, Deep Learning, Statistics, Cloud",Instahyre,2026-05-07,https://example.com/jobs/1037
+1038,Data Scientist,Deloitte India,Mumbai,Hybrid,2-4 years,Full-time,14.7,"Python, SQL, Pandas, NumPy, Data Visualization, Statistics",LinkedIn,2026-05-08,https://example.com/jobs/1038
+1039,Data Scientist,EY India,Pune,Hybrid,1-3 years,Full-time,11.8,"Python, SQL, Machine Learning, Power BI, Tableau, Statistics",Indeed,2026-05-09,https://example.com/jobs/1039
+1040,Data Scientist,KPMG India,Delhi NCR,On-site,3-5 years,Full-time,16.4,"Python, SQL, Machine Learning, Hadoop, Spark, Cloud",Naukri,2026-05-10,https://example.com/jobs/1040
+1041,Data Scientist,Accenture India,Remote,Remote,1-3 years,Full-time,13.2,"Python, SQL, Machine Learning, NLP, Pandas, Git",LinkedIn,2026-05-11,https://example.com/jobs/1041
+1042,Data Scientist,Cognizant,Bengaluru,Hybrid,2-4 years,Full-time,15.8,"Python, SQL, Machine Learning, Statistics, Cloud, Data Visualization",Company Careers,2026-05-12,https://example.com/jobs/1042
+1043,Data Scientist,Mu Sigma,Hyderabad,Hybrid,1-3 years,Full-time,12.9,"Python, SQL, Machine Learning, Pandas, NumPy, Statistics",Indeed,2026-05-13,https://example.com/jobs/1043
+1044,Data Scientist,Freshworks,Chennai,Hybrid,2-4 years,Full-time,14.4,"Python, SQL, Machine Learning, Deep Learning, Cloud, Git",LinkedIn,2026-05-14,https://example.com/jobs/1044
+1045,Business Analyst,ICICI Bank,Mumbai,Hybrid,0-1 years,Full-time,5.7,"SQL, Excel, Power BI, Tableau, Data Visualization",LinkedIn,2026-05-15,https://example.com/jobs/1045
+1046,Business Analyst,HDFC Bank,Delhi NCR,On-site,Fresher,Full-time,4.6,"SQL, Excel, Power BI, Statistics, Data Visualization",Naukri,2026-05-16,https://example.com/jobs/1046
+1047,Business Analyst,Axis Bank,Hyderabad,Hybrid,1-2 years,Full-time,6.8,"SQL, Excel, Tableau, Power BI, Statistics",Indeed,2026-05-17,https://example.com/jobs/1047
+1048,Business Analyst,Deloitte India,Bengaluru,Hybrid,2-4 years,Full-time,10.5,"SQL, Excel, Power BI, Cloud, Data Visualization",LinkedIn,2026-05-18,https://example.com/jobs/1048
+1049,Business Analyst,EY India,Pune,On-site,0-1 years,Full-time,6.1,"SQL, Excel, Tableau, Statistics, Data Visualization",Naukri,2026-05-19,https://example.com/jobs/1049
+1050,Business Analyst,KPMG India,Chennai,Hybrid,Fresher,Full-time,5.0,"SQL, Excel, Power BI, Tableau, Data Visualization",Company Careers,2026-05-20,https://example.com/jobs/1050
+1051,Business Analyst,Accenture India,Remote,Remote,1-2 years,Full-time,7.2,"SQL, Excel, Power BI, Python, Statistics",LinkedIn,2026-05-21,https://example.com/jobs/1051
+1052,Business Analyst,Cognizant,Hyderabad,Hybrid,2-4 years,Full-time,9.6,"SQL, Excel, Tableau, Cloud, Data Visualization",Indeed,2026-05-22,https://example.com/jobs/1052
+1053,Business Analyst,Tata Consultancy Services,Delhi NCR,On-site,0-1 years,Full-time,5.5,"SQL, Excel, Power BI, Statistics, Data Visualization",Naukri,2026-05-23,https://example.com/jobs/1053
+1054,Business Analyst,Infosys,Bengaluru,Hybrid,Fresher,Full-time,4.9,"SQL, Excel, Tableau, Power BI, Python",LinkedIn,2026-05-24,https://example.com/jobs/1054
+1055,Business Analyst,Wipro,Pune,Hybrid,1-2 years,Full-time,6.9,"SQL, Excel, Power BI, Data Visualization, Statistics",Indeed,2026-05-25,https://example.com/jobs/1055
+1056,Business Analyst,HCLTech,Remote,Remote,0-1 years,Full-time,6.0,"SQL, Excel, Tableau, Data Visualization, Cloud",Wellfound,2026-05-26,https://example.com/jobs/1056
+1057,Generative AI Intern,Zoho,Chennai,Hybrid,Internship,Internship,3.2,"Python, OpenAI API, LangChain, RAG, FastAPI, Git",LinkedIn,2026-05-27,https://example.com/jobs/1057
+1058,Generative AI Intern,Freshworks,Bengaluru,Hybrid,Fresher,Internship,4.0,"Python, OpenAI API, LangChain, NLP, Git, FastAPI",Naukri,2026-05-28,https://example.com/jobs/1058
+1059,Generative AI Intern,Razorpay,Remote,Remote,0-1 years,Internship,4.8,"Python, OpenAI API, RAG, LangChain, FastAPI, Cloud",Wellfound,2026-05-29,https://example.com/jobs/1059
+1060,Generative AI Intern,Meesho,Bengaluru,Hybrid,Internship,Internship,3.8,"Python, LangChain, RAG, Git, NLP, OpenAI API",LinkedIn,2026-05-30,https://example.com/jobs/1060
+1061,Generative AI Intern,Fractal Analytics,Hyderabad,Hybrid,Fresher,Internship,4.2,"Python, OpenAI API, FastAPI, LangChain, RAG, Git",Instahyre,2026-05-31,https://example.com/jobs/1061
+1062,Generative AI Intern,Tiger Analytics,Pune,On-site,0-1 years,Internship,3.5,"Python, NLP, OpenAI API, LangChain, Git, Pandas",Indeed,2026-06-01,https://example.com/jobs/1062
+1063,Generative AI Intern,LatentView Analytics,Remote,Remote,Internship,Internship,3.0,"Python, RAG, OpenAI API, LangChain, FastAPI, Git",LinkedIn,2026-06-02,https://example.com/jobs/1063
+1064,Generative AI Intern,Curefit,Delhi NCR,Hybrid,Fresher,Internship,3.6,"Python, OpenAI API, NLP, FastAPI, Git, Cloud",Naukri,2026-06-03,https://example.com/jobs/1064
+1065,Python Developer,Tata Consultancy Services,Pune,On-site,0-1 years,Full-time,5.8,"Python, SQL, FastAPI, Git, Cloud, Pandas",LinkedIn,2026-04-02,https://example.com/jobs/1065
+1066,Python Developer,Infosys,Hyderabad,Hybrid,1-3 years,Full-time,7.4,"Python, SQL, FastAPI, Git, NumPy, Cloud",Naukri,2026-04-04,https://example.com/jobs/1066
+1067,Python Developer,Wipro,Chennai,Hybrid,2-4 years,Full-time,10.8,"Python, SQL, FastAPI, Git, Pandas, NumPy",Indeed,2026-04-06,https://example.com/jobs/1067
+1068,Python Developer,HCLTech,Remote,Remote,1-3 years,Full-time,8.6,"Python, SQL, FastAPI, Cloud, Git, Pandas",Company Careers,2026-04-08,https://example.com/jobs/1068
+1069,Python Developer,Tech Mahindra,Delhi NCR,On-site,0-1 years,Full-time,6.1,"Python, SQL, Git, Cloud, Pandas, NumPy",LinkedIn,2026-04-10,https://example.com/jobs/1069
+1070,Python Developer,Accenture India,Bengaluru,Hybrid,1-3 years,Full-time,9.2,"Python, SQL, FastAPI, Git, Cloud, Data Visualization",Naukri,2026-04-12,https://example.com/jobs/1070
+1071,Python Developer,Cognizant,Mumbai,Hybrid,2-4 years,Full-time,11.5,"Python, SQL, FastAPI, Git, Pandas, Cloud",Indeed,2026-04-14,https://example.com/jobs/1071
+1072,Python Developer,Deloitte India,Hyderabad,Remote,1-3 years,Full-time,9.8,"Python, SQL, FastAPI, Cloud, Git, NumPy",LinkedIn,2026-04-16,https://example.com/jobs/1072
+1073,Product Analyst,Swiggy,Bengaluru,Hybrid,0-1 years,Full-time,6.6,"SQL, Excel, Tableau, Power BI, Statistics, Python",LinkedIn,2026-04-18,https://example.com/jobs/1073
+1074,Product Analyst,Flipkart,Bengaluru,Hybrid,1-2 years,Full-time,8.9,"SQL, Excel, Python, Data Visualization, Statistics, Tableau",Naukri,2026-04-20,https://example.com/jobs/1074
+1075,Product Analyst,Meesho,Remote,Remote,0-1 years,Full-time,7.1,"SQL, Excel, Power BI, Python, Data Visualization",Wellfound,2026-04-22,https://example.com/jobs/1075
+1076,Product Analyst,PhonePe,Hyderabad,Hybrid,1-2 years,Full-time,9.4,"SQL, Excel, Tableau, Statistics, Data Visualization",LinkedIn,2026-04-24,https://example.com/jobs/1076
+1077,Product Analyst,Paytm,Delhi NCR,On-site,2-4 years,Full-time,10.6,"SQL, Excel, Power BI, Python, Statistics",Indeed,2026-04-26,https://example.com/jobs/1077
+1078,Product Analyst,Zomato,Mumbai,Hybrid,0-1 years,Full-time,7.8,"SQL, Excel, Tableau, Power BI, Data Visualization",Naukri,2026-04-28,https://example.com/jobs/1078
+1079,Product Analyst,Ola,Pune,Hybrid,1-2 years,Full-time,8.2,"SQL, Excel, Python, Tableau, Statistics",Instahyre,2026-04-30,https://example.com/jobs/1079
+1080,Product Analyst,Curefit,Chennai,On-site,2-4 years,Full-time,9.7,"SQL, Excel, Power BI, Data Visualization, Statistics",LinkedIn,2026-05-02,https://example.com/jobs/1080
+1081,ML Intern,Fractal Analytics,Bengaluru,Hybrid,Internship,Internship,3.5,"Python, Machine Learning, Pandas, NumPy, Git, Statistics",LinkedIn,2026-05-04,https://example.com/jobs/1081
+1082,ML Intern,Mu Sigma,Hyderabad,Hybrid,Fresher,Internship,3.0,"Python, Machine Learning, Statistics, Pandas, NumPy, Git",Naukri,2026-05-06,https://example.com/jobs/1082
+1083,ML Intern,Tiger Analytics,Chennai,On-site,0-1 years,Internship,4.2,"Python, Machine Learning, Deep Learning, Pandas, Git, SQL",Instahyre,2026-05-08,https://example.com/jobs/1083
+1084,ML Intern,LatentView Analytics,Remote,Remote,Internship,Internship,3.3,"Python, Machine Learning, Pandas, NumPy, Git, Statistics",Wellfound,2026-05-10,https://example.com/jobs/1084
+1085,ML Intern,Zoho,Chennai,Hybrid,Fresher,Internship,3.1,"Python, Machine Learning, Deep Learning, NumPy, Git, Pandas",Company Careers,2026-05-12,https://example.com/jobs/1085
+1086,ML Intern,Freshworks,Bengaluru,Hybrid,0-1 years,Internship,4.5,"Python, Machine Learning, Pandas, Statistics, Git, SQL",LinkedIn,2026-05-14,https://example.com/jobs/1086
+1087,ML Intern,Razorpay,Remote,Remote,Internship,Internship,5.2,"Python, Machine Learning, Deep Learning, FastAPI, Git, Cloud",Wellfound,2026-05-16,https://example.com/jobs/1087
+1088,ML Intern,Swiggy,Delhi NCR,Hybrid,Fresher,Internship,3.8,"Python, Machine Learning, Pandas, NumPy, Statistics, Git",Naukri,2026-05-18,https://example.com/jobs/1088
+1089,ML Intern,Flipkart,Pune,On-site,0-1 years,Internship,4.0,"Python, Machine Learning, Deep Learning, SQL, Pandas, Git",LinkedIn,2026-05-20,https://example.com/jobs/1089
+1090,ML Intern,Meesho,Hyderabad,Hybrid,Internship,Internship,3.6,"Python, Machine Learning, Pandas, NumPy, Git, Data Visualization",Instahyre,2026-05-22,https://example.com/jobs/1090
